@@ -1,0 +1,34 @@
+@startuml
+title Akhmet Tolegen Portfolio — Static Components
+skinparam componentStyle rectangle
+skinparam shadowing false
+
+actor "Visitor" as visitor
+node "Browser" as browser {
+  component "index.html" as html
+  component "css/styles.css" as css
+  component "js/i18n.js" as i18n
+  component "js/main.js" as main
+  artifact "assets/favicon.svg" as favicon
+}
+cloud "InfinityFree HTTPS hosting" as hosting {
+  folder "htdocs" as htdocs
+}
+
+visitor --> browser : HTTPS request / interaction
+htdocs ..> html : serves static page
+htdocs ..> css : serves stylesheet
+htdocs ..> i18n : serves translations
+htdocs ..> main : serves client behavior
+htdocs ..> favicon : serves icon
+html --> css : stylesheet link
+html --> i18n : script
+html --> main : script
+main --> i18n : applies KZ / RU / EN copy
+main --> browser : localized form validation
+
+note bottom of htdocs
+  Upload project root contents directly.
+  No build or server-side code required.
+end note
+@enduml

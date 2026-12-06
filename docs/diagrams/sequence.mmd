@@ -1,0 +1,22 @@
+sequenceDiagram
+    autonumber
+    actor Visitor
+    participant Browser
+    participant Host as InfinityFree htdocs (HTTPS)
+    participant HTML as index.html
+    participant I18N as js/i18n.js
+    participant Main as js/main.js
+
+    Visitor->>Browser: Open portfolio URL
+    Browser->>Host: HTTPS GET /
+    Host-->>Browser: index.html and static assets
+    Browser->>HTML: Parse document with UTF-8 encoding
+    HTML-->>Browser: Render semantic page structure
+    Browser->>I18N: Load KZ / RU / EN dictionaries
+    Browser->>Main: Initialize language and page behavior
+    Main->>Browser: Apply selected copy, title, description, and lang
+    Visitor->>Browser: Select KZ, RU, or EN in sticky header
+    Browser->>Main: Change language
+    Main->>I18N: Read selected language dictionary
+    I18N-->>Main: Localized strings and validation messages
+    Main->>Browser: Update visible copy in place; preserve scroll position

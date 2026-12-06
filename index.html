@@ -1,0 +1,508 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="Akhmet Tolegen, KBTU Information Systems student. Learning portfolio, projects, and future study plans."
+      data-i18n-content="description"
+    />
+    <meta name="theme-color" content="#101311" />
+    <title>Akhmet Tolegen — Information Systems</title>
+    <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="css/styles.css" />
+    <script src="js/i18n.js" defer></script>
+    <script src="js/main.js" defer></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main" data-i18n="skip">Skip to content</a>
+    <div class="ambient-field" aria-hidden="true">
+      <span class="ambient-shape ambient-shape-a"></span>
+      <span class="ambient-shape ambient-shape-b"></span>
+      <span class="ambient-shape ambient-shape-c"></span>
+      <span class="ambient-ring"></span>
+    </div>
+    <header class="site-header">
+      <div class="header-inner">
+        <a
+          class="wordmark"
+          href="#home"
+          aria-label="Akhmet Tolegen — home"
+          data-i18n-aria="homeLabel"
+          >AT<span>.</span></a
+        >
+        <nav
+          class="primary-nav"
+          aria-label="Primary navigation"
+          data-i18n-aria="navLabel"
+        >
+          <a href="#about" data-i18n="navAbout">About</a>
+          <a href="#timeline" data-i18n="navTimeline">Timeline</a>
+          <a href="#learning" data-i18n="navLearning">Learning</a>
+          <a href="#projects" data-i18n="navProjects">Projects</a>
+          <a href="#plans" data-i18n="navPlans">Plans</a>
+          <a href="#beyond" data-i18n="navBeyond">Beyond class</a>
+          <a href="#contact" data-i18n="navContact">Contact</a>
+        </nav>
+        <div class="header-tools">
+          <div
+            class="language-switch"
+            role="group"
+            aria-label="Choose language"
+            data-i18n-aria="languageLabel"
+          >
+            <button type="button" data-lang="kk" aria-pressed="false">
+              KZ
+            </button>
+            <span aria-hidden="true">|</span>
+            <button type="button" data-lang="ru" aria-pressed="false">
+              RU
+            </button>
+            <span aria-hidden="true">|</span>
+            <button type="button" data-lang="en" aria-pressed="true">EN</button>
+          </div>
+          <button
+            class="theme-toggle magnetic"
+            id="theme-toggle"
+            type="button"
+            aria-label="Switch to light theme"
+            data-i18n-aria="themeAriaDark"
+          >
+            <span class="theme-icon" aria-hidden="true">◐</span
+            ><span id="theme-label" data-i18n="themeToLight">Light theme</span>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <main id="main">
+      <section class="hero section-wrap" id="home" aria-labelledby="hero-title">
+        <div class="hero-copy" data-reveal>
+          <p class="eyebrow" data-i18n="heroEyebrow">
+            KBTU · INFORMATION SYSTEMS
+          </p>
+          <h1 id="hero-title">Akhmet<br /><span>Tolegen</span></h1>
+          <p class="hero-lede" data-i18n="heroLede">
+            I’m an Information Systems student at KBTU, building a foundation in
+            software, data, and machine learning.
+          </p>
+          <a class="text-link" href="#projects"
+            ><span data-i18n="heroCta">Explore selected projects</span
+            ><span aria-hidden="true">↘</span></a
+          >
+        </div>
+        <div
+          class="hero-aside"
+          aria-label="Profile summary"
+          data-i18n-aria="profileSummary"
+          data-reveal
+        >
+          <div class="orbit" aria-hidden="true">
+            <span>IS</span>
+            <span class="orbit-marker orbit-marker-a" data-orbit-marker="a"></span>
+            <span class="orbit-marker orbit-marker-b" data-orbit-marker="b"></span>
+          </div>
+          <p class="aside-index">01 / 06</p>
+          <p class="aside-note" data-i18n="heroNote">
+            Curiosity, careful systems thinking, and steady practice.
+          </p>
+        </div>
+        <div class="hero-foot">
+          <span data-i18n="heroLocation">Almaty, Kazakhstan</span
+          ><span data-i18n="heroPortfolio">Student portfolio</span>
+        </div>
+      </section>
+
+      <section
+        class="content-section section-wrap"
+        id="about"
+        aria-labelledby="about-title"
+      >
+        <div class="section-label">
+          <span>01</span><span data-i18n="labelProfile">PROFILE</span>
+        </div>
+        <div class="section-body" data-reveal>
+          <h2 id="about-title" data-i18n="aboutTitle">
+            Learning to make useful things.
+          </h2>
+          <div class="two-column">
+            <p class="lead" data-i18n="aboutLead">
+              I study Information Systems at Kazakh-British Technical University
+              (KBTU), where software and the needs of people and organizations
+              meet.
+            </p>
+            <div class="detail-stack">
+              <p data-i18n="aboutText">
+                My current learning spans web development, databases, and
+                introductory machine learning. I value understanding how a
+                system works end to end, then improving it through practice and
+                collaboration.
+              </p>
+              <dl class="facts">
+                <div>
+                  <dt data-i18n="educationLabel">University / major</dt>
+                  <dd data-i18n="educationValue">KBTU · Information Systems</dd>
+                </div>
+                <div>
+                  <dt data-i18n="schoolLabel">Previous school</dt>
+                  <dd data-i18n="schoolValue">Karaganda BIL (Караганда БИЛ)</dd>
+                </div>
+              </dl>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section
+        class="content-section section-wrap timeline-section"
+        id="timeline"
+        aria-labelledby="timeline-title"
+      >
+        <div class="section-label">
+          <span>02</span><span data-i18n="timelineLabel">TIMELINE</span>
+        </div>
+        <div class="section-body" data-reveal>
+          <h2 id="timeline-title" data-i18n="timelineTitle">
+            Past, present, and what comes next.
+          </h2>
+          <p class="section-intro" data-i18n="timelineIntro">
+            Move across the milestones or focus one to explore the path.
+          </p>
+          <div class="timeline-track" data-timeline role="group" aria-label="Education and plans timeline" data-i18n-aria="timelineAria">
+            <button class="timeline-point is-active" type="button" data-timeline-step="past" aria-pressed="true" aria-controls="timeline-info">
+              <span class="timeline-dot" aria-hidden="true"></span><span data-i18n="timelinePast">Past</span>
+            </button>
+            <button class="timeline-point" type="button" data-timeline-step="now" aria-pressed="false" aria-controls="timeline-info">
+              <span class="timeline-dot" aria-hidden="true"></span><span data-i18n="timelineNow">Now</span>
+            </button>
+            <button class="timeline-point" type="button" data-timeline-step="future" aria-pressed="false" aria-controls="timeline-info">
+              <span class="timeline-dot" aria-hidden="true"></span><span data-i18n="timelineFuture">Future</span>
+            </button>
+          </div>
+          <article class="timeline-info" id="timeline-info" aria-live="polite" aria-atomic="true">
+            <p class="timeline-kicker" id="timeline-kicker" data-i18n="timelinePast">Past</p>
+            <h3 id="timeline-detail-title" data-i18n="timelinePastTitle">Karaganda BIL</h3>
+            <p id="timeline-detail-copy" data-i18n="timelinePastDetail">Previous high school: Karaganda BIL (Караганда БИЛ).</p>
+          </article>
+        </div>
+      </section>
+
+      <section
+        class="content-section section-wrap"
+        id="learning"
+        aria-labelledby="learning-title"
+      >
+        <div class="section-label">
+          <span>03</span><span data-i18n="labelLearning">LEARNING</span>
+        </div>
+        <div class="section-body" data-reveal>
+          <h2 id="learning-title" data-i18n="learningTitle">
+            A growing technical toolkit.
+          </h2>
+          <p class="section-intro" data-i18n="learningIntro">
+            Completed subjects have introduced me to three complementary areas:
+          </p>
+          <div class="learning-grid">
+            <article class="learning-card" data-reveal>
+              <span class="card-number">01</span>
+              <h3 data-i18n="subjectMl">Intro to ML</h3>
+              <p data-i18n="subjectMlDesc">
+                Core ideas and methods in machine learning.
+              </p>
+              <span class="card-foot" data-i18n="subjectMlTag"
+                >MACHINE LEARNING</span
+              >
+            </article>
+            <article class="learning-card" data-reveal>
+              <span class="card-number">02</span>
+              <h3 data-i18n="subjectWeb">Web Dev</h3>
+              <p data-i18n="subjectWebDesc">
+                Foundations of building for the web.
+              </p>
+              <span class="card-foot" data-i18n="subjectWebTag"
+                >WEB DEVELOPMENT</span
+              >
+            </article>
+            <article class="learning-card" data-reveal>
+              <span class="card-number">03</span>
+              <h3 data-i18n="subjectDb">Database</h3>
+              <p data-i18n="subjectDbDesc">
+                Working with structured data and databases.
+              </p>
+              <span class="card-foot" data-i18n="subjectDbTag"
+                >DATA SYSTEMS</span
+              >
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section
+        class="content-section section-wrap"
+        id="projects"
+        aria-labelledby="projects-title"
+      >
+        <div class="section-label">
+          <span>04</span><span data-i18n="labelProjects">PROJECTS</span>
+        </div>
+        <div class="section-body" data-reveal>
+          <h2 id="projects-title" data-i18n="projectsTitle">
+            Learning by building together.
+          </h2>
+          <p class="section-intro" data-i18n="projectsIntro">
+            A selection of projects from my learning portfolio.
+          </p>
+          <div class="project-list">
+            <article class="project-row" data-reveal>
+              <div class="project-main">
+                <h3 data-i18n="fitnessTitle">Fitness Monitoring</h3>
+                <p data-i18n="fitnessDesc">
+                  A project focused on fitness monitoring.
+                </p>
+              </div>
+              <a
+                class="project-link magnetic"
+                href="https://github.com/Yersaiyn1/fitness-monitoring"
+                target="_blank"
+                rel="noopener noreferrer"
+                ><span data-i18n="viewRepo">View repository</span
+                ><span aria-hidden="true">↗</span></a
+              >
+            </article>
+            <article class="project-row" data-reveal>
+              <div class="project-main">
+                <h3 data-i18n="plannerTitle">Study Planner</h3>
+                <p data-i18n="plannerDesc">
+                  A project focused on study planning.
+                </p>
+              </div>
+              <a
+                class="project-link magnetic"
+                href="https://github.com/DaniyarIssengaliyev/Study-Planner"
+                target="_blank"
+                rel="noopener noreferrer"
+                ><span data-i18n="viewRepo">View repository</span
+                ><span aria-hidden="true">↗</span></a
+              >
+            </article>
+          </div>
+          <p class="profile-linkline">
+            <span data-i18n="githubPrompt">More on my GitHub profile</span>
+            <a
+              href="https://github.com/akhmet-tolegen07"
+              target="_blank"
+              rel="noopener noreferrer"
+              >github.com/akhmet-tolegen07 ↗</a
+            >
+          </p>
+        </div>
+      </section>
+
+      <section
+        class="content-section section-wrap"
+        id="beyond"
+        aria-labelledby="beyond-title"
+      >
+        <div class="section-label">
+          <span>05</span><span data-i18n="labelBeyond">BEYOND CLASS</span>
+        </div>
+        <div class="section-body" data-reveal>
+          <h2 id="beyond-title" data-i18n="beyondTitle">
+            Curiosity outside the syllabus.
+          </h2>
+          <div class="two-column">
+            <p class="lead" data-i18n="beyondLead">
+              I enjoy exploring how software can help people organize
+              information and make sense of data.
+            </p>
+            <div class="detail-stack">
+              <p data-i18n="beyondText">
+                Outside coursework, I make time to explore programming topics,
+                read about machine learning, and learn through collaborative
+                project work. These are personal interests rather than formal
+                achievements.
+              </p>
+              <div class="interest-tags">
+                <span data-i18n="interestSoftware">Software engineering</span
+                ><span data-i18n="interestData">Data &amp; ML</span
+                ><span data-i18n="interestCollab">Independent learning</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section
+        class="content-section section-wrap"
+        id="plans"
+        aria-labelledby="plans-title"
+      >
+        <div class="section-label">
+          <span>06</span><span data-i18n="labelPlans">NEXT</span>
+        </div>
+        <div class="section-body" data-reveal>
+          <h2 id="plans-title" data-i18n="plansTitle">
+            Questions I want to pursue.
+          </h2>
+          <p class="section-intro" data-i18n="plansIntro">
+            My current areas of future study and career interest are:
+          </p>
+          <div class="plan-list">
+            <div>
+              <span>01</span>
+              <h3 data-i18n="planDeep">Deep Learning</h3>
+              <p data-i18n="planDeepDesc">
+                Build a stronger understanding of modern learning methods.
+              </p>
+            </div>
+            <div>
+              <span>02</span>
+              <h3 data-i18n="planGo">Go Applications</h3>
+              <p data-i18n="planGoDesc">
+                Explore practical application development with Go.
+              </p>
+            </div>
+            <div>
+              <span>03</span>
+              <h3 data-i18n="planMl">ML Engineering</h3>
+              <p data-i18n="planMlDesc">
+                Learn how to turn machine learning ideas into dependable
+                systems.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section
+        class="content-section section-wrap contact-section"
+        id="contact"
+        aria-labelledby="contact-title"
+      >
+        <div class="section-label">
+          <span>07</span><span data-i18n="labelContact">CONTACT</span>
+        </div>
+        <div class="section-body">
+          <h2 id="contact-title" data-i18n="contactTitle">
+            Start a conversation.
+          </h2>
+          <div class="two-column contact-columns">
+            <div>
+              <p class="lead" data-i18n="contactLead">
+                For study or project conversations, you can reach me by email or
+                GitHub.
+              </p>
+              <p class="contact-email">
+                <a href="mailto:ak_tolegen@kbtu.kz">
+                  <svg class="contact-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                    <rect x="3.5" y="5.5" width="17" height="13" rx="2" />
+                    <path d="m4.5 7 7.5 6 7.5-6" />
+                  </svg>
+                  <span>ak_tolegen@kbtu.kz</span><span aria-hidden="true">↗</span>
+                </a>
+              </p>
+              <p>
+                <a
+                  href="https://github.com/akhmet-tolegen07"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  ><svg class="contact-icon github-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                    <path d="M12 2.6a9.5 9.5 0 0 0-3 18.5c.48.09.65-.2.65-.46v-1.67c-2.65.58-3.21-1.12-3.21-1.12-.44-1.1-1.06-1.39-1.06-1.39-.87-.6.07-.59.07-.59.96.07 1.47.98 1.47.98.85 1.46 2.23 1.04 2.78.79.08-.62.33-1.04.6-1.28-2.12-.24-4.35-1.06-4.35-4.72 0-1.04.37-1.9.98-2.57-.1-.24-.43-1.22.1-2.54 0 0 .8-.26 2.62.98a9.1 9.1 0 0 1 4.77 0c1.82-1.24 2.61-.98 2.61-.98.53 1.32.2 2.3.1 2.54.62.67.98 1.53.98 2.57 0 3.67-2.24 4.48-4.37 4.71.34.3.64.88.64 1.78v2.5c0 .26.17.56.66.46A9.5 9.5 0 0 0 12 2.6Z" />
+                  </svg><span data-i18n="githubProfile">GitHub profile</span><span aria-hidden="true">↗</span></a
+                >
+              </p>
+            </div>
+            <div>
+              <form id="contact-form" novalidate>
+                <div class="form-field">
+                  <label for="sender-name" data-i18n="formName">Your name</label
+                  ><input
+                    id="sender-name"
+                    name="name"
+                    type="text"
+                    autocomplete="name"
+                    required
+                    maxlength="100"
+                    aria-describedby="name-error"
+                    data-i18n-placeholder="formNamePlaceholder"
+                    placeholder="Name"
+                  /><span class="field-error" id="name-error"></span>
+                </div>
+                <div class="form-field">
+                  <label for="sender-email" data-i18n="formEmail"
+                    >Your email</label
+                  ><input
+                    id="sender-email"
+                    name="email"
+                    type="email"
+                    autocomplete="email"
+                    required
+                    maxlength="254"
+                    aria-describedby="email-error"
+                    data-i18n-placeholder="formEmailPlaceholder"
+                    placeholder="you@example.com"
+                  /><span class="field-error" id="email-error"></span>
+                </div>
+                <div class="form-field">
+                  <label for="sender-message" data-i18n="formMessage"
+                    >Message</label
+                  ><textarea
+                    id="sender-message"
+                    name="message"
+                    rows="5"
+                    required
+                    maxlength="5000"
+                    aria-describedby="message-error"
+                    data-i18n-placeholder="formMessagePlaceholder"
+                    placeholder="Write a short message"
+                  ></textarea
+                  ><span class="field-error" id="message-error"></span>
+                </div>
+                <p class="privacy-note" data-i18n="formPrivacy">
+                  Please do not include sensitive personal data. This form
+                  prepares an email in your email app; it does not send or store
+                  your message on this website.
+                </p>
+                <button class="button" type="submit">
+                  <span data-i18n="formSubmit">Prepare email</span
+                  ><span aria-hidden="true">↗</span>
+                </button>
+                <p
+                  class="form-status"
+                  id="form-status"
+                  role="status"
+                  aria-live="polite"
+                ></p>
+              </form>
+            </div>
+          </div>
+          <aside class="privacy-statement">
+            <span class="privacy-mark" aria-hidden="true">i</span>
+            <p>
+              <strong data-i18n="privacyTitle">Privacy statement</strong
+              ><br /><span data-i18n="privacyText"
+                >No home address, phone number, personal IDs, grades, or
+                official documents are published or collected on this
+                website.</span
+              >
+            </p>
+          </aside>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="section-wrap footer-inner">
+        <a class="wordmark" href="#home">AT<span>.</span></a>
+        <p data-i18n="footerText">Akhmet Tolegen · Student portfolio</p>
+        <a href="#home" data-i18n="backTop">Back to top ↑</a
+        ><span class="copyright">© <span id="year">2026</span></span>
+      </div>
+    </footer>
+    <div class="physics-cursor" id="physics-cursor" aria-hidden="true">
+      <span></span>
+    </div>
+  <div class="cursor-glow" id="cursor-glow" aria-hidden="true"></div>
+  </body>
+</html>
